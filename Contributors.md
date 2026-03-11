@@ -1497,3 +1497,6 @@ Merjen Amanmuradova
 - [Samrah Inayat](https:/github.com/scamzy)
 - [Kozzontherun] (https://github.com/KozzOnTheRun)
 - [Adicondro] (https://github.com/adicondro)
+- John Doe
+- Jane Smith
+- trilogy
